@@ -1,14 +1,3 @@
-SQA Take-Home Assignment – Manual Testing Portfolio
-
-## 📌 Overview
-This repository contains test artifacts created as part of a take-home
-Software Quality Assurance (SQA) interview assignment. The purpose of this
-assignment was to demonstrate my ability to plan, execute, and report a
-complete manual testing cycle for Android applications and web platforms.
-
-All tested applications and websites are publicly available.
-No confidential, internal, or proprietary information is included.
-
 ## 🧪 Applications & Websites Tested
 - Android Application – App Testing Service
 - Android Application – EchoGPT
@@ -40,6 +29,3 @@ No confidential, internal, or proprietary information is included.
 - Markdown Documentation
 - Manual Testing Techniques
 
-## 📝 Notes
-This project is intended for learning, skill demonstration, and professional
-portfolio purposes only.
