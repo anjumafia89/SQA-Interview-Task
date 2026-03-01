@@ -26,6 +26,5 @@
 - Android OS
 - Google Chrome (DevTools)
 - Google Sheets
-- Markdown Documentation
 - Manual Testing Techniques
 
